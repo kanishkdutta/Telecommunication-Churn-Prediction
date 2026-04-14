@@ -11,14 +11,13 @@ Customer churn is one of the most costly problems in the telecom industry. Acqui
 
 ---
 
-## 📁 Dataset
+##  Dataset
 
 - **Source:** [IBM Telco Customer Churn — Kaggle](https://www.kaggle.com/datasets/blastchar/telco-customer-churn)
 - **Size:** 7,043 customers × 21 features
 - **Target variable:** `Churn` (Yes / No)
 - **Key features:** tenure, contract type, monthly charges, internet service, payment method
 
-> Download the dataset from the link above and place `WA_Fn-UseC_-Telco-Customer-Churn.csv` in the project root directory before running the notebook.
 
 ---
 
@@ -79,7 +78,7 @@ Trained three models with 5-fold cross-validation on SMOTE-balanced training dat
 
 ---
 
-## 📊 Key Findings
+## Key Findings
 
 - **Contract type** is the strongest churn predictor — month-to-month customers churn at 3x the rate of two-year contract customers
 - **Tenure** has a strong inverse relationship with churn — customers who stay beyond 12 months show significantly lower churn risk
@@ -88,7 +87,7 @@ Trained three models with 5-fold cross-validation on SMOTE-balanced training dat
 
 ---
 
-## 🛠 Tech Stack
+##  Tech Stack
 
 | Category | Tools |
 |---|---|
@@ -102,7 +101,7 @@ Trained three models with 5-fold cross-validation on SMOTE-balanced training dat
 
 ---
 
-## 🚀 How to Run
+## How to Run
 
 1. Clone the repository
 ```bash
